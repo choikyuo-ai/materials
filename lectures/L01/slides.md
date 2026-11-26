@@ -138,7 +138,7 @@ layout: default
 | **Canvas** | Grades |
 | **Podcast** (optional) | A Brief before each lecture, a Deep Dive after |
 
-<div class="caption mt-6">Lectures are recorded (CAEN + Zoom). Podcast episodes are AI-generated from course materials and <em>de-identified</em> transcripts. Nobody is named. Want something out? Email the staff address; it comes out.</div>
+<div class="caption mt-6">Lectures are recorded (CAEN + Zoom). Podcast episodes are AI-generated from course materials and <em>de-identified</em> transcripts. Nobody is named. Want something out? Post privately on Ed; it comes out.</div>
 
 <!--
 Say the recording line plainly, don't bury it. Ed is the one they must
@@ -149,7 +149,7 @@ actually check — the podcast announcement is already up there.
 layout: default
 ---
 
-<div class="label">Staff · one address</div>
+<div class="label">Staff · reach us on Ed</div>
 
 # Who you're dealing with
 
@@ -159,11 +159,11 @@ layout: default
 
 <div class="mt-6">
 
-`eecs-aase-staff@umich.edu` reaches all four.
+Ed reaches all four.
 
 </div>
 
-<div class="caption mt-4">Personal things (extensions, accommodations, hardware) → email. Anything the class would benefit from hearing → Ed.</div>
+<div class="caption mt-4">Personal things (extensions, accommodations, hardware) → a private post. Anything the class would benefit from hearing → a public one.</div>
 
 <!--
 Office hours start this week; confirmed times and rooms go up on Ed.

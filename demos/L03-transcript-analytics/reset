@@ -77,7 +77,7 @@ printf '__pycache__/\n*.pyc\n.aider*\n.env\n' > "$dest/.gitignore"
 cd "$dest"
 git init -q
 git add -A
-git -c user.name="EECS 498" -c user.email="aase@umich.edu" \
+git -c user.name="EECS 498" -c user.email="aase-demo@example.com" \
   commit -qm "transcript-analytics, before the demo"
 
 # If git init ever failed, aider would walk up, find the parent repo, and start
