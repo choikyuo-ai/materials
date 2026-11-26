@@ -31,4 +31,4 @@ If a week is missing, it has not happened yet.
 ## Links
 
 - Course site: https://eecs498-aase.github.io
-- Questions: Ed, or eecs-aase-staff@umich.edu
+- Questions: Ed, with a private post for anything personal
